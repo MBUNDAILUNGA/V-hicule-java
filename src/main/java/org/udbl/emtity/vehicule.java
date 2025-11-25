@@ -1,11 +1,14 @@
-import java.time.LocalDate;
+package org.udbl.emtity;
 
+import org.udbl.interfaces.IVehicule;
+
+public abstract class vehicule implements IVehicule{}
 public class Vehicule {
-    private String marque;
-    private int annee;
-    private String model;
-    private String immatriculation;
-    private double kilometrage;
+    protected String marque;
+    protected int annee;
+    protected String model;
+    protected String immatriculation;
+    protected double kilometrage;
 
     public Vehicule(String marque, int annee, String model, String immatriculation, double kilometrage){
         this.marque = marque;
@@ -14,7 +17,7 @@ public class Vehicule {
         this.immatriculation = immatriculation;
         this.kilometrage = kilometrage;
     }
-    public Vehicule(){
+    public Vehicule(String d008, String randomAccessMemories, String s, int i, boolean b, int i1){
 
     }
     public void setMarque(String marque){
@@ -54,13 +57,14 @@ public class Vehicule {
     public String getImmatriculation() {
         return this.immatriculation;
     }
+    @Override
 
-    public void description(){
-        System.out.println("Marque : " +this.marque);
-        System.out.println("Année : " +this.annee);
-        System.out.println("Model : " +this.model);
-        System.out.println("kilometrage : " +this.kilometrage);
-        System.out.println("Immatriculation : " +this.immatriculation);
+    public void afficherInfos(){
+        System.out.println("Marque : " + marque);
+        System.out.println("Année : " + annee);
+        System.out.println("Model : " + model);
+        System.out.println("kilometrage : " +kilometrage);
+        System.out.println("Immatriculation : " + immatriculation);
         System.out.println("______________________");
 
     }
