@@ -4,23 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="19eea575-0bb6-414a-a0dd-40d7abe60851" name="Changes" comment="first commit">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/udbl/emtity/Camion.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/udbl/emtity/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/udbl/emtity/Moto.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/udbl/emtity/Velo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/udbl/emtity/Voiture.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/udbl/interfaces/IVehicule.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.name" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Camion.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Moto.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Vehicule.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/udbl/emtity/vehicule.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Velo.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Voiture.java" beforeDir="false" />
-    </list>
+    <list default="true" id="19eea575-0bb6-414a-a0dd-40d7abe60851" name="Changes" comment="first commit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -37,6 +21,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "MBUNDAILUNGA"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/MBUNDAILUNGA/V-hicule-java.git",
+    "accountId": "fd554d83-2718-49e0-99a8-66c090d21b7f"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -75,7 +71,23 @@
       <option name="project" value="LOCAL" />
       <updated>1763215835072</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="first commit">
+      <option name="closed" value="true" />
+      <created>1764061238621</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1764061238621</updated>
+    </task>
+    <task id="LOCAL-00003" summary="first commit">
+      <option name="closed" value="true" />
+      <created>1764061277770</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1764061277770</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
